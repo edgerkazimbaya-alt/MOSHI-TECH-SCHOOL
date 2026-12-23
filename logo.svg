@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Moshi Technical S0135 Emblem">
+  <path d="M60 6 L108 24 L108 62 C108 88 86 105 60 114 C34 105 12 88 12 62 L12 24 Z" fill="#071933" stroke="#38bdf8" stroke-width="4"/>
+  <circle cx="60" cy="60" r="22" fill="none" stroke="#eab308" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <text x="60" y="66" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#ffffff">S0135</text>
+</svg>

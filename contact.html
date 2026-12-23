@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Moshi Technical Secondary School (S0135)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Karanga, Moshi MC • Kilimanjaro Region, Tanzania</span>
+      <span class="badge">NECTA Code: S0135</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="logo.svg" alt="Moshi Technical Emblem" />
+        <div>
+          <div class="brand-title">Moshi Technical</div>
+          <div class="brand-sub">Secondary School • S0135</div>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="about.html" class="">About</a></li>
+          <li><a href="academics.html" class="">Academics</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact &amp; Map</h1>
+        <p>Verified contact listings and map coordinates for Moshi Technical Secondary School.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <h3>Verified Contacts</h3>
+          <ul class="facts" style="margin-bottom:1.1rem;">
+            <li><span>Postal Address</span><span>P.O. Box 3014, Kilimanjaro</span></li>
+            <li><span>Joining PDF Phone</span><span>0755 011 478</span></li>
+            <li><span>Directory Phones</span><span>0754 311 702 / +255 27 2744075</span></li>
+            <li><span>Email (PDF)</span><span>moshitechnical63@gmail.com</span></li>
+            <li><span>Coordinates</span><span>-3.34447, 37.30864</span></li>
+          </ul>
+          <div class="map-box">
+            <iframe
+              title="Moshi Technical Secondary School Map"
+              loading="lazy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=37.298%2C-3.354%2C37.319%2C-3.335&amp;layer=mapnik&amp;marker=-3.34447%2C37.30864">
+            </iframe>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Static Inquiry Form</h3>
+          <form id="staticForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" class="form-control" type="text" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" class="form-control" type="email" required />
+            </div>
+            <div class="form-group">
+              <label for="msg">Message</label>
+              <textarea id="msg" class="form-control" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Submit (Static Notice)</button>
+          </form>
+          <p id="staticStatus" style="display:none; margin-top:0.85rem; color:#7dd3fc; font-size:0.9rem;"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Moshi Technical Secondary School</h4>
+          <p>Government boarding technical secondary school in Karanga, Moshi MC, Kilimanjaro Region, Tanzania (P.O. Box 3014).</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Official Portals</h4>
+          <ul>
+            <li><a href="https://onlinesys.necta.go.tz/results/2025/csee/results/s0135.htm" target="_blank" rel="noopener noreferrer">NECTA S0135 Results</a></li>
+            <li><a href="https://selform.tamisemi.go.tz/content/selection-and-allocation/2026/first-selection/kilimanjaro/moshi%20mc/S0135/index.html" target="_blank" rel="noopener noreferrer">TAMISEMI 2026 Selection</a></li>
+            <li><a href="https://onlinesys.necta.go.tz/selection/selection/inst/S0135-MOSHI%20TECH.pdf" target="_blank" rel="noopener noreferrer">Joining Instructions PDF</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear"></span> Moshi Technical Secondary School (S0135)</span>
+        <span>Static Dark Blue Edition</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
